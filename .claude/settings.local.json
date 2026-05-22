@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\Users\\\\int0003\\\\Desktop\\\\newservicewebsite\\\\css\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\Users\\\\int0003\\\\Desktop\\\\newservicewebsite\\\\js\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\Users\\\\int0003\\\\Desktop\\\\newservicewebsite\\\\pages\")"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "gurgaonservice-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GurgaonService multi-service marketing website (static)",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "preview": "npm run start",
+    "check": "node scripts/check-deploy.js"
+  }
+}

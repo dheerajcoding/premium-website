@@ -1,0 +1,9 @@
+# Netlify clean URL aliases (optional)
+/contact              /contact.html              200
+/pages/cricket-academy /pages/cricket-academy.html 200
+/pages/water-bottle    /pages/water-bottle.html    200
+/pages/import-export   /pages/import-export.html   200
+/pages/tax-filing      /pages/tax-filing.html      200
+/pages/gangajal        /pages/gangajal.html        200
+/pages/sewage-cleaning /pages/sewage-cleaning.html 200
+/pages/tour-travel     /pages/tour-travel.html     200
